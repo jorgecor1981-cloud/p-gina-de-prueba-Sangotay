@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervecería Sangotay | Cerveza Artesanal del Valle del Huasco, Chile</title>
+    <meta name="description" content="Cervecería Sangotay: Cerveza artesanal de alta calidad, elaborada cuidadosamente en el Valle del Huasco, Atacama, Chile. Sabores equilibrados y auténtica identidad local.">
+    <meta name="keywords" content="Cerveza artesanal, Cervecería Sangotay, Valle del Huasco, Cerveza Atacama, Cerveza chilena, Cervecería artesanal Huasco">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Cervecería Sangotay — Cerveza Artesanal con Identidad">
+    <meta property="og:description" content="Sabores equilibrados, elaboración cuidadosa e identidad propia nacida en el Valle del Huasco. Descubre Sangotay.">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terracota: {
+                            DEFAULT: '#A6533B',
+                            dark: '#853e2a',
+                            light: '#bf6b52'
+                        },
+                        amber: {
+                            gold: '#C98228',
+                            dark: '#8C541E',
+                            glow: '#e09838'
+                        },
+                        sangotay: {
+                            bg: '#12100E',
+                            card: '#1C1916',
+                            cardHover: '#26221E',
+                            cream: '#F8F3EA',
+                            muted: '#A39B8E',
+                            border: '#3D342C'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #12100E;
+            color: #F8F3EA;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-editorial {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Subtle background noise texture */
+        .bg-grain {
+            background-image: radial-gradient(rgba(201, 130, 40, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+
+        /* Amber & Terracotta Glow Effects */
+        .glow-amber {
+            box-shadow: 0 0 35px -5px rgba(201, 130, 40, 0.25);
+        }
+
+        .glow-terracota {
+            box-shadow: 0 0 35px -5px rgba(166, 83, 59, 0.3);
+        }
+
+        .text-gradient-amber {
+            background: linear-gradient(135deg, #F8F3EA 0%, #C98228 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-terracota {
+            background: linear-gradient(135deg, #F8F3EA 20%, #A6533B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glassmorphism elements */
+        .glass-panel {
+            background: rgba(28, 25, 22, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(201, 130, 40, 0.15);
+        }
+
+        /* Floating button pulse animation */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 0.4; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+        .animate-pulse-ring {
+            animation: pulse-ring 2.5s infinite ease-in-out;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #12100E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3D342C;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A6533B;
+        }
+    </style>
+</head>
+<body class="bg-sangotay-bg text-sangotay-cream antialiased selection:bg-terracota selection:text-white bg-grain">
+
+    <!-- NAVIGATION BAR -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass-panel rounded-full px-6 py-3 border border-sangotay-border/60">
+            <!-- Brand Logo / Name -->
+            <a href="#hero" class="flex items-center gap-3 group">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-amber-gold to-terracota flex items-center justify-center text-sangotay-bg font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-beer-mug-empty"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-editorial text-lg tracking-wider font-semibold text-sangotay-cream group-hover:text-amber-gold transition-colors">SANGOTAY</span>
+                    <span class="text-[9px] tracking-widest text-sangotay-muted uppercase -mt-1">Cervecería Artesanal</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-sangotay-cream/80">
+                <a href="#hero" class="hover:text-amber-gold transition-colors">Inicio</a>
+                <a href="#historia" class="hover:text-amber-gold transition-colors">Nuestra Identidad</a>
+                <a href="#cervezas" class="hover:text-amber-gold transition-colors">Nuestras Cervezas</a>
+                <a href="#elaboracion" class="hover:text-amber-gold transition-colors">Elaboración</a>
+                <a href="#valle" class="hover:text-amber-gold transition-colors">El Valle</a>
+            </nav>
+
+            <!-- CTA Primary Header Button -->
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="bg-gradient-to-r from-amber-gold to-terracota hover:from-amber-glow hover:to-terracota-light text-sangotay-bg font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all transform hover:-translate-y-0.5 shadow-lg flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Contactar por WhatsApp</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden text-sangotay-cream text-xl p-2 hover:text-amber-gold transition-colors">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-3 glass-panel rounded-2xl p-6 border border-sangotay-border">
+            <nav class="flex flex-col gap-4 text-center font-medium">
+                <a href="#hero" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Inicio</a>
+                <a href="#historia" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Nuestra Identidad</a>
+                <a href="#cervezas" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Nuestras Cervezas</a>
+                <a href="#elaboracion" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Elaboración y Calidad</a>
+                <a href="#valle" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">El Valle del Huasco</a>
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                   target="_blank" 
+                   class="bg-gradient-to-r from-amber-gold to-terracota text-sangotay-bg font-bold py-3 rounded-full mt-2 flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Consultar por WhatsApp</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECTION 1 — HERO -->
+    <section id="hero" class="relative min-h-screen pt-28 pb-16 flex items-center justify-center overflow-hidden">
+        <!-- Cinematic Background Effects -->
+        <div class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-amber-gold/15 via-terracota/10 to-sangotay-bg"></div>
+        
+        <!-- Decorative Ambient Light Orbs -->
+        <div class="absolute top-1/4 left-10 w-72 h-72 bg-amber-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-terracota/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Hero Text Content -->
+            <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6">
+                
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sangotay-card/80 border border-amber-gold/30 text-amber-gold text-xs font-semibold tracking-wider uppercase backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-terracota animate-ping"></span>
+                    <span>Valle del Huasco • Atacama, Chile</span>
+                </div>
+
+                <!-- Main H1 Heading -->
+                <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-sangotay-cream leading-[1.15]">
+                    Cerveza artesanal <br class="hidden sm:block">
+                    <span class="text-gradient-amber">con identidad</span> <br>
+                    del Valle del Huasco.
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-lg sm:text-xl text-sangotay-muted max-w-2xl font-light leading-relaxed">
+                    Sabores equilibrados, elaboración cuidadosa y una identidad propia en cada cerveza. Creada para quienes buscan una experiencia auténtica y diferente.
+                </p>
+
+                <!-- CTA Buttons Group -->
+                <div class="pt-4 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+                    <!-- Primary CTA -->
+                    <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto bg-gradient-to-r from-amber-gold via-terracota to-terracota-dark text-sangotay-bg hover:text-white font-bold text-base px-8 py-4 rounded-full shadow-xl hover:shadow-amber-gold/20 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-3 border border-amber-gold/40 group">
+                        <i class="fa-brands fa-whatsapp text-xl group-hover:scale-110 transition-transform"></i>
+                        <span>Quiero conocer Sangotay</span>
+                        <i class="fa-solid fa-arrow-right text-sm group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+
+                    <!-- Secondary CTA -->
+                    <a href="#cervezas" 
+                       class="w-full sm:w-auto bg-sangotay-card/80 hover:bg-sangotay-cardHover text-sangotay-cream hover:text-amber-gold font-medium text-base px-7 py-4 rounded-full border border-sangotay-border transition-all flex items-center justify-center gap-2">
+                        <span>Conoce nuestras cervezas</span>
+                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Micro-copy highlights -->
+                <div class="pt-6 grid grid-cols-3 gap-4 border-t border-sangotay-border/50 w-full max-w-lg text-center lg:text-left">
+                    <div>
+                        <span class="block text-amber-gold font-bold text-lg font-editorial">100%</span>
+                        <span class="text-xs text-sangotay-muted">Artesanal</span>
+                    </div>
+                    <div>
+                        <span class="block text-terracota font-bold text-lg font-editorial">Origen</span>
+                        <span class="text-xs text-sangotay-muted">Valle del Huasco</span>
+                    </div>
+                    <div>
+                        <span class="block text-amber-gold font-bold text-lg font-editorial">Calidad</span>
+                        <span class="text-xs text-sangotay-muted">Sin atajos</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Hero Cinematic Image Visual -->
+            <div class="lg:col-span-5 relative flex justify-center items-center">
+                <div class="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-amber-gold/30 group">
+                    <!-- High quality warm atmospheric image representing artisanal beer -->
+                    <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=1000&auto=format&fit=crop" 
+                         alt="Cerveza Artesanal Sangotay servida en vaso con tonos ámbar y terracota" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    
+                    <!-- Gradient Overlays for Cinematic Touch -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute inset-0 bg-gradient-to-tr from-terracota/20 via-transparent to-amber-gold/20"></div>
+
+                    <!-- Floating Badge on Glass -->
+                    <div class="absolute bottom-6 left-6 right-6 glass-panel rounded-2xl p-4 border border-amber-gold/20">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-amber-gold/20 text-amber-gold flex items-center justify-center font-bold text-lg">
+                                🍺
+                            </div>
+                            <div>
+                                <p class="text-xs text-sangotay-muted uppercase tracking-wider font-semibold">Promesa de Marca</p>
+                                <p class="text-sm font-serif italic text-sangotay-cream">“Hecha con identidad y dedicada a la calidad.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 2 — EL CONTEXTO / LA HISTORIA -->
+    <section id="historia" class="py-24 relative bg-sangotay-card/40 border-y border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Story Visual Grid -->
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="h-64 rounded-2xl overflow-hidden border border-sangotay-border relative">
+                            <!-- Territory / Nature / Huasco River vibe -->
+                            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Paisaje del Valle del Huasco" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            <div class="absolute bottom-3 left-3 bg-sangotay-bg/80 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] text-amber-gold font-medium">
+                                El Valle
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl overflow-hidden border border-sangotay-border relative">
+                            <!-- Crafting details -->
+                            <img src="https://images.unsplash.com/photo-1584225064785-c62a8b43d148?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Ingredientes y malta artesanal" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pt-8">
+                        <div class="h-44 rounded-2xl overflow-hidden border border-sangotay-border relative">
+                            <!-- Foam & texture -->
+                            <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Espuma y detalle de cerveza artesanal" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="h-64 rounded-2xl overflow-hidden border border-sangotay-border relative">
+                            <!-- Glass / Toasting -->
+                            <img src="https://images.unsplash.com/photo-1518176258614-45849302888b?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Vasos de cerveza servidos" 
+                                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            <div class="absolute bottom-3 left-3 bg-sangotay-bg/80 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] text-terracota-light font-medium">
+                                El Resultado
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story Text Content -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-terracota font-semibold text-xs tracking-widest uppercase">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Origen & Territorio</span>
+                    </div>
+
+                    <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream leading-tight">
+                        Hay lugares que dejan huella. <br>
+                        <span class="text-gradient-terracota">El Valle del Huasco es uno de ellos.</span>
+                    </h2>
+
+                    <p class="text-sangotay-muted text-base sm:text-lg leading-relaxed font-light">
+                        Y desde este territorio atemporal nace Cervecería Sangotay: una propuesta de cerveza artesanal que busca convertir el cuidado en cada etapa, la pasión por la calidad y la autenticidad local en una experiencia memorable para quien la prueba.
+                    </p>
+
+                    <p class="text-sangotay-cream/90 text-base leading-relaxed">
+                        No buscamos hacer una cerveza más en el mercado. Sangotay se elabora pensando en aquellos momentos donde detenerse a disfrutar un buen vaso realmente importa. Cada botella lleva consigo la calidez de nuestra tierra y la dedicación artesanal de un trabajo bien hecho.
+                    </p>
+
+                    <!-- Quote Box -->
+                    <div class="p-5 rounded-2xl bg-sangotay-bg border-l-4 border-amber-gold">
+                        <p class="text-sm italic text-sangotay-cream/90">
+                            “Una cerveza artesanal no es solo una bebida; es la expresión del esfuerzo, el tiempo y el lugar donde cobra vida.”
+                        </p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://wa.me/56937194829?text=Hola,%20me%20gustaría%20saber%20más%20sobre%20Sangotay%20y%20sus%20cervezas." 
+                           target="_blank"
+                           class="inline-flex items-center gap-2 text-amber-gold hover:text-amber-glow font-semibold text-sm group">
+                            <span>Descubre el mundo Sangotay por WhatsApp</span>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 3 — EL PROBLEMA DEL CLIENTE -->
+    <section class="py-20 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <div class="inline-flex items-center gap-2 text-amber-gold font-semibold text-xs tracking-widest uppercase mb-4">
+                <i class="fa-solid fa-eye"></i>
+                <span>Una experiencia distinta</span>
+            </div>
+
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-sangotay-cream mb-6">
+                No toda cerveza artesanal entrega <br class="hidden sm:block">
+                <span class="text-gradient-amber">la experiencia que estás buscando.</span>
+            </h2>
+
+            <p class="text-sangotay-muted text-base sm:text-lg max-w-3xl mx-auto leading-relaxed mb-12">
+                Buscas algo diferente. Quieres buen sabor, cuerpo equilibrado, carácter y la tranquilidad de saborear un producto auténtico. Sin embargo, muchas opciones terminan sintiéndose genéricas, industriales o inconsistentes.
+            </p>
+
+            <!-- Contrast Comparison Card -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                <!-- Generic / Industrial -->
+                <div class="glass-panel p-8 rounded-3xl border border-red-900/20 relative">
+                    <div class="w-10 h-10 rounded-full bg-red-950/40 text-red-400 flex items-center justify-center font-bold text-lg mb-4">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-sangotay-cream mb-2">Las opciones masivas habituales</h3>
+                    <ul class="space-y-3 text-sm text-sangotay-muted">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-dot text-red-400/60 mt-1 text-xs"></i>
+                            <span>Sabores estandarizados y carentes de personalidad.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-dot text-red-400/60 mt-1 text-xs"></i>
+                            <span>Procesos industriales acelerados donde se pierde el detalle.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-dot text-red-400/60 mt-1 text-xs"></i>
+                            <span>Marcas sin arraigo ni conexión con un territorio real.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Sangotay Alternative -->
+                <div class="glass-panel p-8 rounded-3xl border border-amber-gold/40 bg-gradient-to-b from-amber-gold/10 to-transparent relative">
+                    <div class="w-10 h-10 rounded-full bg-amber-gold/20 text-amber-gold flex items-center justify-center font-bold text-lg mb-4">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-sangotay-cream mb-2">La propuesta Sangotay</h3>
+                    <ul class="space-y-3 text-sm text-sangotay-cream/90">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-check text-amber-gold mt-1 text-xs"></i>
+                            <span>Sabores equilibrados desarrollados con paciencia y esmero.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-check text-amber-gold mt-1 text-xs"></i>
+                            <span>Elaboración artesanal cuidadosa en cada etapa de preparación.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle-check text-amber-gold mt-1 text-xs"></i>
+                            <span>Identidad propia, orgullosamente nacida en el Valle del Huasco.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Transitional Callout -->
+            <div class="mt-12">
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20probar%20Cerveza%20Sangotay." 
+                   target="_blank"
+                   class="inline-flex items-center gap-3 text-sangotay-cream bg-terracota hover:bg-terracota-dark px-7 py-3.5 rounded-full font-semibold text-sm transition-all shadow-lg hover:shadow-terracota/30">
+                    <span>Quiero probar algo auténtico</span>
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 4 — POR QUÉ SANGOTAY -->
+    <section class="py-24 bg-sangotay-card/30 relative border-t border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-terracota uppercase tracking-widest text-xs font-bold block mb-2">Pilares de Excelencia</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream">
+                    Por qué elegir <span class="text-gradient-amber">Sangotay</span>
+                </h2>
+                <p class="text-sangotay-muted text-base mt-4 font-light">
+                    Tres razones fundamentales que definen el carácter y el compromiso detrás de cada una de nuestras cervezas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Benefit 1 -->
+                <div class="glass-panel p-8 rounded-3xl border border-sangotay-border hover:border-amber-gold/50 transition-all group duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-gold/15 text-amber-gold flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                    </div>
+                    <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider block mb-1">Beneficio 01</span>
+                    <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mb-3">Alta Calidad</h3>
+                    <p class="text-sangotay-muted text-sm leading-relaxed">
+                        Selección cuidadosa de ingredientes y un compromiso firme con una elaboración artesanal rigurosa que prioriza la excelencia en cada lote.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="glass-panel p-8 rounded-3xl border border-sangotay-border hover:border-terracota/50 transition-all group duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-terracota/15 text-terracota flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <span class="text-xs text-terracota font-semibold uppercase tracking-wider block mb-1">Beneficio 02</span>
+                    <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mb-3">Sabores Equilibrados</h3>
+                    <p class="text-sangotay-muted text-sm leading-relaxed">
+                        Cervezas desarrolladas con atención al equilibrio, permitiendo apreciar el carácter, aroma y matices en cada sorbo.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="glass-panel p-8 rounded-3xl border border-sangotay-border hover:border-amber-gold/50 transition-all group duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-gold/15 text-amber-gold flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider block mb-1">Beneficio 03</span>
+                    <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mb-3">Identidad del Valle</h3>
+                    <p class="text-sangotay-muted text-sm leading-relaxed">
+                        Una cerveza artesanal que nace desde el Valle del Huasco y busca expresar una identidad propia, auténtica e inconfundible.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 5 — NUESTRAS CERVEZAS -->
+    <section id="cervezas" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <span class="text-amber-gold uppercase tracking-widest text-xs font-bold block mb-2">Carta de Selección</span>
+                    <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream">
+                        Nuestras <span class="text-gradient-amber">Cervezas</span>
+                    </h2>
+                    <p class="text-sangotay-muted text-base mt-2 font-light max-w-xl">
+                        Conoce nuestras variedades elaboradas artesanalmente en el Valle del Huasco. Haz clic en tu favorita para consultar disponibilidad directamente por WhatsApp.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-2 rounded-full inline-flex border border-sangotay-border">
+                    <span class="px-4 py-1.5 rounded-full bg-amber-gold text-sangotay-bg font-bold text-xs">Artesanales Premium</span>
+                    <span class="px-4 py-1.5 text-sangotay-muted text-xs font-medium">Valle del Huasco</span>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid with Golden Ale and Scottish Ale -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Product Card 1: GOLDEN ALE -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-amber-gold/50 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative h-64 overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=800&auto=format&fit=crop" 
+                             alt="Cerveza Artesanal Sangotay Golden Ale" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-amber-gold border border-amber-gold/30">
+                            Dorada & Refrescante
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider">Golden Ale Artesanal</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Sangotay Golden Ale</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Cerveza dorada, fresca y de amargor suave. Diseñada para resaltar la sutileza de sus maltas seleccionadas con un final limpio y aromático, ideal para disfrutar en el clima cálido del Valle del Huasco.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-amber-gold">Perfil de sabor:</strong> Malta dorada, suave balance de lúpulo y cuerpo ligero.</p>
+                            <p><strong class="text-amber-gold">Sensación:</strong> Refrescante, equilibrada y fácil de tomar.</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">Consultar disponibilidad</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20la%20cerveza%20Golden%20Ale%20de%20Sangotay%20y%20conocer%20su%20disponibilidad." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2: SCOTTISH ALE -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-terracota/60 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative h-64 overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?q=80&w=800&auto=format&fit=crop" 
+                             alt="Cerveza Artesanal Sangotay Scottish Ale" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-terracota-light border border-terracota/40">
+                            Rojiza & Acaramelada
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-terracota-light font-semibold uppercase tracking-wider">Scottish Ale Artesanal</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Sangotay Scottish Ale</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Cerveza de tono rojizo-ámbar profundo con un distintivo perfil acaramelado. Destaca por el cálido carácter de sus maltas tostadas, entregando un cuerpo medio y un sabor envolvente con personalidad.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-terracota-light">Perfil de sabor:</strong> Caramelo, malta tostada y suave dulzor equilibrado.</p>
+                            <p><strong class="text-terracota-light">Sensación:</strong> Maltosa, envolvente y con buen cuerpo.</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">Consultar disponibilidad</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20la%20cerveza%20Scottish%20Ale%20de%20Sangotay%20y%20conocer%20su%20disponibilidad." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-terracota hover:bg-terracota-light text-white font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3: LOTES Y EDICIONES ESPECIALES -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-amber-gold/40 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative h-64 overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?q=80&w=800&auto=format&fit=crop" 
+                             alt="Lotes de cerveza artesanal Sangotay" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-amber-gold border border-amber-gold/30">
+                            Edición Artesanal
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider">Valle del Huasco</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Lotes Especiales</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Elaboramos lotes artesanalmente respetando los tiempos de maduración. Escríbenos para consultar las partidas disponibles recientemente embotelladas y listas para disfrutar.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-amber-gold">Producción:</strong> Lotes reducidos y cuidados en cada detalle.</p>
+                            <p><strong class="text-amber-gold">Consulta:</strong> Disponibilidad directa por WhatsApp.</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">Consultar por WhatsApp</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20los%20lotes%20disponibles%20de%20Cerveza%20Sangotay." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Custom Pack CTA Box -->
+            <div class="mt-12 glass-panel p-8 rounded-3xl border border-amber-gold/30 bg-gradient-to-r from-sangotay-card via-amber-gold/10 to-sangotay-card flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div>
+                    <h4 class="font-editorial text-2xl font-bold text-sangotay-cream">¿Quieres probar Golden Ale o Scottish Ale?</h4>
+                    <p class="text-sangotay-muted text-sm mt-1">Escríbenos para consultar stock, coordinar tu entrega o resolver cualquier duda directamente por WhatsApp.</p>
+                </div>
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20disponibilidad%20de%20Sangotay%20Golden%20Ale%20y%20Scottish%20Ale." 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="whitespace-nowrap bg-gradient-to-r from-amber-gold to-terracota hover:from-amber-glow hover:to-terracota-light text-sangotay-bg font-bold text-sm px-6 py-3.5 rounded-full shadow-lg transition-transform transform hover:-translate-y-0.5 flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Consultar por WhatsApp</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 6 — ELABORACIÓN Y CALIDAD -->
+    <section id="elaboracion" class="py-24 bg-sangotay-card/50 relative border-y border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-terracota uppercase tracking-widest text-xs font-bold block mb-2">Proceso Visual</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream">
+                    Elaboración y <span class="text-gradient-terracota">Calidad</span>
+                </h2>
+                <p class="text-sangotay-muted text-base mt-4 font-light">
+                    Búsqueda constante de excelencia. Un proceso artesanal estructurado para garantizar sabores equilibrados en cada entrega.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Step 01 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-amber-gold/40 block mb-2">01</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Selección</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Escogemos ingredientes con estándares claros para asegurar la base idónea de cada propuesta.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Atención a la materia prima
+                    </div>
+                </div>
+
+                <!-- Step 02 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-terracota/40 block mb-2">02</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Elaboración</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Respetamos los tiempos y procesos artesanales necesarios para consolidar el carácter deseado.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-terracota-light font-semibold uppercase tracking-wider">
+                        Paciencia artesanal
+                    </div>
+                </div>
+
+                <!-- Step 03 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-amber-gold/40 block mb-2">03</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Cuidado</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Supervisión constante en cada etapa para lograr la estabilidad de sabor y perfil en el producto final.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Supervisión de calidad
+                    </div>
+                </div>
+
+                <!-- Step 04 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-terracota/40 block mb-2">04</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Resultado</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Una cerveza artesanal lista para ser disfrutada, con cuerpo, aroma y la impronta del Valle del Huasco.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-terracota-light font-semibold uppercase tracking-wider">
+                        Experiencia completa
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Note -->
+            <div class="mt-12 text-center text-sm text-sangotay-muted font-light italic">
+                “Se nota que aquí importa lo que hay dentro de la botella.”
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 7 — EL VALLE DEL HUASCO -->
+    <section id="valle" class="py-24 relative overflow-hidden">
+        
+        <!-- Background Image Parallax Feel -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop" 
+                 alt="Valle del Huasco panorama" 
+                 class="w-full h-full object-cover opacity-20 filter blur-sm">
+            <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-sangotay-bg/80 to-sangotay-bg"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-amber-gold font-semibold text-xs tracking-widest uppercase">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>El Alma del Producto</span>
+                    </div>
+
+                    <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream leading-tight">
+                        Una cerveza también puede <br>
+                        <span class="text-gradient-amber">contar de dónde viene.</span>
+                    </h2>
+
+                    <p class="text-sangotay-muted text-base sm:text-lg leading-relaxed font-light">
+                        El Valle del Huasco no es un fondo decorativo: es el origen de nuestro carácter. Entre montañas, valles fértiles y el clima característico del norte verde de Chile, Sangotay encuentra la inspiración para crear una cerveza artesanal con arraigo y propósito.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="p-4 rounded-2xl bg-sangotay-card/80 border border-sangotay-border">
+                            <h4 class="font-serif font-bold text-amber-gold text-lg mb-1">Identidad Local</h4>
+                            <p class="text-xs text-sangotay-muted">Un producto que rinde tributo a la riqueza y calidez de su territorio.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-sangotay-card/80 border border-sangotay-border">
+                            <h4 class="font-serif font-bold text-terracota-light text-lg mb-1">Carácter Auténtico</h4>
+                            <p class="text-xs text-sangotay-muted">Sin fórmulas apresuradas ni etiquetas vacías. Artesanía pura.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="https://wa.me/56937194829?text=Hola,%20quisiera%20conocer%20más%20de%20Cervecería%20Sangotay%20del%20Valle%20del%20Huasco." 
+                           target="_blank"
+                           class="inline-flex items-center gap-3 bg-gradient-to-r from-amber-gold to-terracota text-sangotay-bg font-bold px-7 py-3.5 rounded-full shadow-lg hover:shadow-amber-gold/20 transition-all">
+                            <span>Quiero conocer Sangotay</span>
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visual Collage -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm sm:max-w-md">
+                        <div class="aspect-square rounded-3xl overflow-hidden border border-amber-gold/30 shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1518176258614-45849302888b?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Detalle cerveza Sangotay Valle del Huasco" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-6 -left-6 glass-panel p-5 rounded-2xl border border-amber-gold/40 max-w-xs">
+                            <p class="text-xs font-serif italic text-sangotay-cream">
+                                “Cada sorbo conecta con la esencia artesanal del Valle del Huasco.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8 — TESTIMONIOS (Plantilla preparada para incorporar testimonios reales confirmados) -->
+    <section class="py-20 bg-sangotay-card/30 relative border-t border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-terracota uppercase tracking-widest text-xs font-bold block mb-2">Comunidad</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-sangotay-cream">
+                    Lo que dicen quienes ya probaron <span class="text-gradient-amber">Sangotay</span>
+                </h2>
+                <p class="text-sangotay-muted text-sm mt-2 font-light">
+                    Espacio reservado para las experiencias y valoraciones reales de nuestros clientes.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Testimonial Placeholder 1 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border/60 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="text-amber-gold text-xs flex gap-1">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <p class="text-sangotay-muted text-sm italic">
+                            "[TESTIMONIO REAL DE CLIENTE — Espacio reservado para incorporar opinión confirmada sobre la experiencia y sabor de Sangotay]"
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40">
+                        <p class="text-xs font-bold text-sangotay-cream">[NOMBRE DEL CLIENTE]</p>
+                        <p class="text-[11px] text-sangotay-muted">[CIUDAD / REGIONAL]</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 2 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border/60 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="text-amber-gold text-xs flex gap-1">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <p class="text-sangotay-muted text-sm italic">
+                            "[TESTIMONIO REAL DE CLIENTE — Espacio reservado para incorporar valoración real sobre el equilibrio y la calidad de la cerveza]"
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40">
+                        <p class="text-xs font-bold text-sangotay-cream">[NOMBRE DEL CLIENTE]</p>
+                        <p class="text-[11px] text-sangotay-muted">[CIUDAD / REGIONAL]</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 3 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border/60 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="text-amber-gold text-xs flex gap-1">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <p class="text-sangotay-muted text-sm italic">
+                            "[TESTIMONIO REAL DE CLIENTE — Espacio reservado para incorporar recomendación real de un amante de la cerveza artesanal]"
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40">
+                        <p class="text-xs font-bold text-sangotay-cream">[NOMBRE DEL CLIENTE]</p>
+                        <p class="text-[11px] text-sangotay-muted">[CIUDAD / REGIONAL]</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 9 — CTA FINAL -->
+    <section class="py-24 relative bg-gradient-to-b from-sangotay-bg via-sangotay-card to-sangotay-bg border-t border-sangotay-border/50">
+        <!-- Glow Orbs -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-terracota/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
+            
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-gold/20 text-amber-gold flex items-center justify-center text-3xl border border-amber-gold/40">
+                🍺
+            </div>
+
+            <h2 class="font-editorial text-3xl sm:text-5xl lg:text-6xl font-bold text-sangotay-cream leading-tight">
+                Hay cervezas que simplemente tomas. <br>
+                <span class="text-gradient-amber">Y hay cervezas que recuerdas.</span>
+            </h2>
+
+            <p class="text-sangotay-muted text-base sm:text-xl font-light max-w-2xl mx-auto">
+                Descubre Sangotay, cerveza artesanal hecha con identidad y dedicada a la calidad.
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20Sangotay%20y%20consultar%20por%20sus%20cervezas." 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto bg-gradient-to-r from-amber-gold via-terracota to-terracota-dark text-sangotay-bg hover:text-white font-bold text-lg px-9 py-4 rounded-full shadow-2xl hover:shadow-amber-gold/30 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-3 border border-amber-gold/50">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Quiero conocer Sangotay</span>
+                </a>
+            </div>
+
+            <p class="text-xs text-sangotay-muted tracking-wider uppercase pt-2">
+                Respuesta directa por WhatsApp • Valle del Huasco, Atacama
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-sangotay-bg border-t border-sangotay-border py-12 text-sm text-sangotay-muted">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-8 border-b border-sangotay-border/50">
+                
+                <!-- Brand Info -->
+                <div class="md:col-span-5 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-amber-gold flex items-center justify-center text-sangotay-bg font-bold text-sm">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <span class="font-editorial text-xl font-bold text-sangotay-cream">Cervecería Sangotay</span>
+                    </div>
+                    <p class="text-xs text-sangotay-muted leading-relaxed max-w-sm">
+                        “Cerveza artesanal, hecha con identidad y dedicada a la calidad.”
+                    </p>
+                    <p class="text-xs text-amber-gold/80 flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Valle del Huasco, Región de Atacama, Chile</span>
+                    </p>
+                </div>
+
+                <!-- Navigation Quick Links -->
+                <div class="md:col-span-4 space-y-2 text-xs">
+                    <p class="text-sangotay-cream font-semibold uppercase tracking-wider mb-2">Navegación</p>
+                    <div class="flex flex-wrap gap-x-6 gap-y-2">
+                        <a href="#hero" class="hover:text-amber-gold transition-colors">Inicio</a>
+                        <a href="#historia" class="hover:text-amber-gold transition-colors">Nuestra Identidad</a>
+                        <a href="#cervezas" class="hover:text-amber-gold transition-colors">Cervezas</a>
+                        <a href="#elaboracion" class="hover:text-amber-gold transition-colors">Elaboración</a>
+                        <a href="#valle" class="hover:text-amber-gold transition-colors">El Valle</a>
+                    </div>
+                </div>
+
+                <!-- Contact & WhatsApp Direct -->
+                <div class="md:col-span-3 flex flex-col items-start md:items-end space-y-3">
+                    <a href="https://wa.me/56937194829?text=Hola,%20contacto%20desde%20la%20página%20web%20de%20Cervecería%20Sangotay." 
+                       target="_blank"
+                       class="inline-flex items-center gap-2 text-sangotay-cream bg-sangotay-card border border-sangotay-border hover:border-amber-gold px-4 py-2.5 rounded-full text-xs font-semibold transition-colors">
+                        <i class="fa-brands fa-whatsapp text-amber-gold text-base"></i>
+                        <span>+56 9 3719 4829</span>
+                    </a>
+                    
+                    <!-- Social Placeholder Notice (Only displayed if social accounts are officially added) -->
+                    <div class="text-[11px] text-sangotay-muted/60 italic">
+                        <span>Contacto oficial vía WhatsApp</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Notice -->
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-sangotay-muted/70 gap-4">
+                <p>© Cervecería Sangotay. Todos los derechos reservados.</p>
+                <p class="text-[11px]">Valle del Huasco, Atacama • Cerveza Artesanal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING MOBILE WHATSAPP BUTTON (ALWAYS ACCESSIBLE) -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+        
+        <!-- Tooltip Badge (Visible on desktop / large mobile) -->
+        <div class="hidden sm:flex glass-panel px-3 py-1.5 rounded-full text-xs font-medium text-sangotay-cream border border-amber-gold/30 shadow-xl items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span>¿Consultas? Escríbenos por WhatsApp</span>
+        </div>
+
+        <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Contactar por WhatsApp"
+           class="relative group w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center text-2xl shadow-2xl transition-all duration-300 transform hover:scale-110">
+            
+            <!-- Pulse Effect -->
+            <span class="absolute inset-0 rounded-full bg-emerald-500 animate-pulse-ring -z-10"></span>
+            
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Toggle Logic
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Header Background Blur Change on Scroll
+            const header = document.getElementById('main-header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('py-2');
+                    header.classList.remove('py-4');
+                } else {
+                    header.classList.add('py-4');
+                    header.classList.remove('py-2');
+                }
+            });
+
+            // Smooth Scroll Adjustment for Fixed Header
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault();
+                        const headerOffset = 90;
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
